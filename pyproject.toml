@@ -1,0 +1,22 @@
+[project]
+name = "crm-lead-scorer"
+version = "0.1.0"
+description = "Opinionated lead-scoring agent with deterministic LLM-as-judge eval harness, built on public CRM data."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Anderson Hirota" }]
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.32",
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "requests>=2.31",
+]
+
+[project.urls]
+Homepage = "https://github.com/aehirota/crm-lead-scorer"
+Author = "https://gtmsystemslab.com"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

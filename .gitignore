@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Action log (per-actor audit logs are runtime state)
+src/.action_log/
+
+# Data files — fetched at install time, not committed.
+# Kept out of the repo because the Maven Analytics CRM Sales Opportunities
+# dataset is redistributed under their public terms; users fetch from source
+# via scripts/fetch_data.py.
+src/data/*.csv
+data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
